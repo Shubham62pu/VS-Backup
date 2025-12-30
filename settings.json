@@ -1,0 +1,6 @@
+{
+    "redhat.telemetry.enabled": true,
+    "explorer.confirmDelete": false,
+    "jdk.telemetry.enabled": true,
+    "jdk.jdkhome": "c:\\Users\\LENOVO\\OneDrive\\Desktop\\PROGRAMMING\\oracleJdk-25"
+}
